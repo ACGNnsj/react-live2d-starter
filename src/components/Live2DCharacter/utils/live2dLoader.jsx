@@ -32,7 +32,6 @@ class SimpleUserModel extends CubismUserModel {
         const moc3Url = new URL(model3.FileReferences.Moc, baseUrl).toString();
         const moc3Buffer = await (await fetch(moc3Url)).arrayBuffer();
         this.loadModel(moc3Buffer);
-
         // Physics if available
         if (model3.FileReferences.Physics) {
             const physicsUrl = new URL(model3.FileReferences.Physics, baseUrl).toString();
@@ -149,7 +148,7 @@ function loadImage(src) {
 
 export async function loadLive2DModel(gl, model3Url) {
     if (!frameworkStarted) {
-        L2D.CubismFramework.startUp();
+        L2D.CubismFramework.startUp({logFunction: console.log, loggingLevel: 4});
         L2D.CubismFramework.initialize();
         frameworkStarted = true;
     }
