@@ -1,0 +1,24 @@
+.custom-scrollbar {
+    scrollbar-width: thick;
+    scrollbar-color: #a8f0e9 #0f766e;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 12px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #0f766e;
+    border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #a8f0e9; /* 浅青色，与深青背景对比明显 */
+    border-radius: 8px;
+    background-clip: padding-box; /* 关键：防止压缩可点击区域 */
+    min-height: 40px; /* 增加滑块高度，更好点 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #7de8df;
+}

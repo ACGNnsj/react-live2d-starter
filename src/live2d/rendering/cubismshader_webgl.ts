@@ -64,7 +64,7 @@ export class CubismShader_WebGL {
    * ブレンドモード用のシェーダーを読み込む
    */
   private async loadBlendModeShaders(): Promise<void> {
-    const shaderDir = '/assets/live2d/sdk/Framework/Shaders/WebGL/';
+    const shaderDir = './assets/live2d/sdk/Framework/Shaders/WebGL/';
 
     // シェーダーファイルのパスとプロパティの対応
     // NOTE: prop は CubismShader_WebGL に設定された変数名

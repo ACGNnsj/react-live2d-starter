@@ -26,7 +26,7 @@ class SimpleUserModel extends CubismUserModel {
     }
 
     async loadFromModel3(gl, model3Url) {
-        const baseUrl = new URL(model3Url, window.location.origin);
+        const baseUrl = new URL(model3Url, window.location.href);
         const model3 = await (await fetch(baseUrl.toString())).json();
 
         const moc3Url = new URL(model3.FileReferences.Moc, baseUrl).toString();

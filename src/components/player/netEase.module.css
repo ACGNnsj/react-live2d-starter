@@ -1,0 +1,157 @@
+/* 网易云音乐播放器样式 - 严格使用 CSS Module，文件名：netEase.module.css */
+.player {
+    --primary: #e81123;
+    --bg-main: #121212;
+    --bg-light: #1e1e1e;
+    --text-white: #ffffff;
+    --text-gray: #b3b3b3;
+    --border: #282828;
+
+    max-width: 500px;
+    margin: 20px auto;
+    background: var(--bg-main);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    color: var(--text-white);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* 文件选择 */
+.fileInput {
+    display: block;
+    margin: 0 auto 20px;
+    color: var(--text-gray);
+}
+
+/* 封面区域 */
+.coverWrapper {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.coverImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.spinning {
+    animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* 歌曲信息 */
+.trackInfo {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.trackTitle {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.trackArtist {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin: 0;
+}
+
+/* 播放控制 */
+.playControl {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.playBtn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    border: none;
+    color: var(--text-white);
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 进度条 */
+.progressBar {
+    width: 100%;
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    outline: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.progressBar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+}
+
+.timeDisplay {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text-gray);
+    margin-top: 4px;
+}
+
+/* 音量控制 */
+.volumeControl {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.volumeBtn {
+    background: none;
+    border: none;
+    color: var(--text-white);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.volumeSlider {
+    width: 80px;
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    outline: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+}
+
+/* 隐藏 Vidstack 原生UI */
+.vidstackPlayer {
+    display: none;
+}
